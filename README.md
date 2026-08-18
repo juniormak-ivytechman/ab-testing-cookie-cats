@@ -143,7 +143,7 @@ ab-testing-cookie-cats/
 │   │   └── Data loading, exploration, descriptive statistics
 │   ├── 02_hypothesis_testing.ipynb
 │   │   └── Two-proportion z-tests, effect sizes, confidence intervals
-│   └── 03_business_decision.ipynb (optional)
+│   └── 03_business_decision.ipynb
 │       └── Revenue analysis and business case build
 ├── data/
 │   └── cookie_cats.csv (~90k player records)
@@ -168,7 +168,7 @@ ab-testing-cookie-cats/
 - Calculates z-statistics, p-values, relative risk, and 95% confidence intervals
 - **Output:** Statistical significance decisions and effect sizes
 
-**03_business_decision.ipynb** (if added)
+**03_business_decision.ipynb** 
 - Would integrate retention results with revenue data
 - Calculate ROI of different gate placements
 - Build business case for final recommendation
